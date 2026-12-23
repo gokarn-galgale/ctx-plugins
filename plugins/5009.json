@@ -7,6 +7,6 @@
   "server_check_url": "http://localhost:5009",
   "login_url": "http://localhost:5009/app/login/",
   "pkg": ["php", "git", "wget"],
-  "post_install_script": "<raw-url-to-5009_post.sh>",
+  "post_install_script": "https://raw.githubusercontent.com/gokarn-galgale/ctx-plugins/refs/heads/main/scripts/5009_post.sh",
   "start": "php -S 0.0.0.0:5009 -t . router.php"
 }
