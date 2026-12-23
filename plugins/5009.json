@@ -5,7 +5,8 @@
   "port": 5009,
   "playlist": "http://localhost:5009/app/playlist.php",
   "server_check_url": "http://localhost:5009",
-  "login_url": "http://localhost:5009",
+  "login_url": "http://localhost:5009/app/login/",
   "pkg": ["php", "git", "wget"],
-  "start": "php -S 0.0.0.0:5009 -t ."
+  "post_install_script": "<raw-url-to-5009_post.sh>",
+  "start": "php -S 0.0.0.0:5009 -t . router.php"
 }
